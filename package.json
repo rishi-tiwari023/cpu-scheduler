@@ -1,0 +1,62 @@
+{
+  "name": "cpu-scheduler",
+  "version": "1.0.0",
+  "description": "A comprehensive npm package for CPU scheduling algorithms simulation including FCFS, SJF, SRTF, Round Robin, Priority, MLQ, and MLFQ with detailed metrics calculation",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "dev": "tsc --watch",
+    "examples": "node examples/basic-usage.js && node examples/performance-comparison.js",
+    "examples:basic": "node examples/basic-usage.js",
+    "examples:performance": "node examples/performance-comparison.js",
+    "examples:typescript": "tsc examples/typescript-usage.ts --outDir examples/dist && node examples/dist/typescript-usage.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "cpu",
+    "scheduling",
+    "algorithms",
+    "operating-system",
+    "os",
+    "simulation",
+    "fcfs",
+    "sjf",
+    "srtf",
+    "round-robin",
+    "priority-scheduling",
+    "mlq",
+    "mlfq",
+    "turnaround-time",
+    "waiting-time",
+    "gantt-chart",
+    "process-scheduling",
+    "cpu-scheduler",
+    "scheduling-simulator"
+  ],
+  "author": "Rishi Tiwari",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rishi-tiwari023/cpu-scheduler.git"
+  },
+  "homepage": "https://github.com/rishi-tiwari023/cpu-scheduler#readme",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
